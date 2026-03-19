@@ -7,3 +7,4 @@ Zoe Christison (Lead Dev)
 Claire Elder (Junior Dev)
     Email: elderfamily05@gmail.com
 Reika Takahashi (Junior Dev)
+    Email: tak25004@byui.edu
