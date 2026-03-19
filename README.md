@@ -4,5 +4,6 @@ Contact info:
 Otavio Borges (Client)
 Zoe Christison (Lead Dev)
     Email: chr25019@byui.edy
-(Junior Dev)
-(Junior Dev)
+Claire Elder (Junior Dev)
+    Email: elderfamily05@gmail.com
+Reika Takahashi (Junior Dev)
